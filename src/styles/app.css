@@ -1,0 +1,110 @@
+/* Casca do aplicativo, início e configurações. MOBILE-FIRST: o base é o celular (barra inferior); a partir de 960px entra o menu lateral. */
+
+/* Base (celular) --------------------------------------------------------- */
+.sidebar { display: none; }
+.content { min-height: 100vh; min-height: 100dvh; padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+.topbar { height: calc(60px + env(safe-area-inset-top)); padding: env(safe-area-inset-top) 16px 0; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #e8ece4; background: rgba(245, 247, 241, 0.94); backdrop-filter: blur(14px); position: sticky; top: 0; z-index: 20; }
+.crumb { display: none; font-size: 12px; color: var(--muted); }
+.crumb strong { color: var(--ink); font-size: 13px; }
+.mobilebrand { display: flex; align-items: center; gap: 8px; font-weight: 900; color: var(--forest); font-size: 15px; }
+.mobilebrand .brandmark { width: 32px; height: 32px; border-radius: 10px; font-size: 11px; }
+.mobile-logout { display: inline-flex; }
+.topbalance { display: flex; align-items: center; gap: 8px; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 9px 12px; font-size: 12px; font-weight: 800; }
+.coin { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--lime); color: #315126; font-size: 11px; font-weight: 900; }
+
+.main { max-width: 980px; margin: 0 auto; padding: 20px 16px 28px; }
+.pagehead { margin-bottom: 20px; }
+.pagehead .eyebrow { font-size: 10px; text-transform: uppercase; letter-spacing: 1.7px; font-weight: 900; color: #688a5d; margin-bottom: 8px; }
+.pagehead h1 { font-size: 24px; line-height: 1.15; letter-spacing: -0.8px; color: #172a20; }
+.pagehead p { margin-top: 8px; color: var(--muted); font-size: 14px; line-height: 1.55; }
+
+/* Barra de navegação inferior (polegar alcança) */
+.mobilebottom { display: grid; position: fixed; bottom: 0; left: 0; right: 0; background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(14px); border-top: 1px solid var(--line); padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); z-index: 40; grid-template-columns: repeat(2, 1fr); gap: 4px; }
+.mobilebottom a { color: #7e8b80; border-radius: 12px; min-height: 52px; padding: 6px 2px; font-size: 11px; font-weight: 800; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; text-decoration: none; }
+.mobilebottom a.active { background: #eef5e5; color: #345d37; }
+.mobilebottom .mi { font-size: 19px; }
+
+/* Início (provisório) */
+.hero { background: var(--forest); color: #fff; border-radius: 22px; padding: 24px 20px; position: relative; overflow: hidden; box-shadow: var(--shadow); }
+.hero::after { content: ''; position: absolute; width: 220px; height: 220px; border-radius: 50%; right: -80px; top: -100px; border: 1px solid rgba(201, 243, 106, 0.22); box-shadow: 0 0 0 30px rgba(201, 243, 106, 0.035), 0 0 0 60px rgba(201, 243, 106, 0.025); }
+.hero-inner { position: relative; z-index: 1; max-width: 520px; }
+.hero h2 { font-size: 25px; line-height: 1.12; letter-spacing: -1px; margin-bottom: 11px; }
+.hero h2 span { color: var(--lime); }
+.hero p { color: #bdd0c2; font-size: 14px; line-height: 1.65; }
+
+/* Cartões e linhas */
+.card { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 18px 16px; margin-bottom: 14px; }
+.card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
+.card-head h2 { font-size: 16px; letter-spacing: -0.3px; }
+.card-head p { font-size: 13px; color: var(--muted); margin-top: 5px; line-height: 1.5; max-width: 520px; }
+.rows { display: grid; }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 0; border-top: 1px solid #edf0e9; flex-wrap: wrap; }
+.row:first-child { border-top: 0; padding-top: 4px; }
+.row .label { font-size: 14px; font-weight: 750; }
+.row .sub { font-size: 13px; color: var(--muted); margin-top: 4px; line-height: 1.5; }
+.row .value { font-size: 14px; color: #34523d; font-weight: 700; text-align: left; overflow-wrap: anywhere; }
+.row-main { min-width: 0; flex: 1 1 100%; }
+.row > .button { width: 100%; } /* ação do item ocupa a largura toda no celular: fácil de tocar */
+
+.profile-top { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+.profile-top .avatar { width: 54px; height: 54px; font-size: 18px; background: #e4eee0; color: #315a37; }
+.profile-top h2 { font-size: 18px; letter-spacing: -0.5px; overflow-wrap: anywhere; }
+.profile-top p { color: var(--muted); font-size: 13px; margin-top: 4px; overflow-wrap: anywhere; }
+.avatar { width: 36px; height: 36px; background: #d9e8d7; border-radius: 50%; display: grid; place-items: center; color: var(--forest); font-size: 12px; font-weight: 850; flex-shrink: 0; }
+
+.session { display: flex; align-items: center; gap: 12px; padding: 14px 0; border-top: 1px solid #edf0e9; flex-wrap: wrap; }
+.session:first-child { border-top: 0; padding-top: 4px; }
+.session-icon { width: 40px; height: 40px; border-radius: 12px; background: #edf5e5; display: grid; place-items: center; font-size: 18px; flex-shrink: 0; }
+.session-info { min-width: 0; flex: 1 1 160px; }
+.session-info strong { font-size: 14px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.session-info span { display: block; font-size: 13px; color: var(--muted); margin-top: 4px; }
+.session > .button { margin-left: auto; }
+.danger-zone { border-color: #f2d6d1; background: #fffafa; }
+.skeleton { height: 14px; border-radius: 8px; background: linear-gradient(90deg, #edf1e9, #f7f9f4, #edf1e9); background-size: 200% 100%; animation: shimmer 1.2s infinite; margin: 10px 0; }
+@keyframes shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+
+/* Tablet / celular largo */
+@media (min-width: 640px) {
+  .main { padding: 26px 28px 40px; }
+  .pagehead h1 { font-size: 26px; }
+  .card { padding: 22px; margin-bottom: 16px; }
+  .hero { padding: 28px; }
+  .hero h2 { font-size: 28px; }
+  .row-main { flex: 1 1 220px; }
+  .row > .button { width: auto; }
+  .row .value { text-align: right; }
+}
+
+/* Desktop: menu lateral no lugar da barra inferior */
+@media (min-width: 960px) {
+  .sidebar { position: fixed; inset: 0 auto 0 0; width: 246px; background: var(--forest); color: #dbe8dc; padding: 24px 16px 18px; display: flex; flex-direction: column; z-index: 30; }
+  .sidebar .brand { display: flex; align-items: center; gap: 11px; padding: 0 10px 27px; }
+  .sidebar .brandmark { width: 42px; height: 42px; }
+  .navlabel { font-size: 10px; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; color: #7f9d89; padding: 15px 12px 8px; }
+  .nav { display: flex; flex-direction: column; gap: 4px; }
+  .navlink { display: flex; align-items: center; gap: 12px; color: #b9cfc0; padding: 12px 13px; border-radius: 12px; font-size: 13px; font-weight: 650; transition: 0.18s; text-decoration: none; }
+  .navlink:hover { background: rgba(255, 255, 255, 0.06); color: #fff; text-decoration: none; }
+  .navlink.active { background: #284d3b; color: #fff; box-shadow: inset 3px 0 var(--lime); }
+  .navicon { width: 21px; font-size: 17px; text-align: center; }
+  .sidebottom { margin-top: auto; }
+  .sideprofile { display: flex; align-items: center; gap: 10px; padding: 15px 8px 2px; border-top: 1px solid rgba(220, 240, 221, 0.12); }
+  .sideprofile .who { min-width: 0; flex: 1; }
+  .sideprofile .name { font-size: 12px; font-weight: 750; color: #fff; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sideprofile .plan { font-size: 10px; color: #9fb6a5; margin-top: 3px; }
+  .sidelogout { border: 1px solid rgba(255, 255, 255, 0.16); background: transparent; color: #dbe8dc; border-radius: 9px; padding: 7px 9px; font-size: 11px; font-weight: 800; }
+  .sidelogout:hover { background: rgba(255, 255, 255, 0.08); }
+
+  .content { margin-left: 246px; padding-bottom: 0; }
+  .topbar { height: 72px; padding: 0 38px; }
+  .crumb { display: block; }
+  .mobilebrand, .mobile-logout, .mobilebottom { display: none; }
+  .main { padding: 30px 38px 60px; }
+  .pagehead { margin-bottom: 24px; }
+  .pagehead h1 { font-size: 27px; letter-spacing: -1px; }
+  .hero { padding: 30px; border-radius: 24px; }
+  .hero h2 { font-size: 29px; letter-spacing: -1.15px; }
+  .hero p { font-size: 13px; }
+  .hero::after { width: 280px; height: 280px; right: -75px; top: -115px; box-shadow: 0 0 0 36px rgba(201, 243, 106, 0.035), 0 0 0 72px rgba(201, 243, 106, 0.025); }
+  .profile-top .avatar { width: 58px; height: 58px; font-size: 19px; }
+  .profile-top h2 { font-size: 19px; }
+}
