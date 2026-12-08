@@ -15,7 +15,7 @@ export function AuthLayout({ title, lead, children, footer }: AuthLayoutProps) {
         <div className="auth-brand">
           <div className="brandmark">GL</div>
           <div>
-            <div className="brandname">green liga</div>
+            <div className="brandname">green league</div>
             <div className="brandtag">futebol + estratégia</div>
           </div>
         </div>
@@ -26,7 +26,7 @@ export function AuthLayout({ title, lead, children, footer }: AuthLayoutProps) {
             <br />
             <span>A estratégia é sua.</span>
           </h2>
-          <p>Analise os confrontos, escolha seus prognósticos e construa seu caminho no ranking da Green Liga.</p>
+          <p>Analise os confrontos, escolha seus prognósticos e construa seu caminho no ranking da Green League.</p>
           <ul className="auth-points">
             <li>1.000 fichas virtuais a cada rodada</li>
             <li>Estatísticas dos clubes para embasar sua análise</li>
@@ -40,7 +40,7 @@ export function AuthLayout({ title, lead, children, footer }: AuthLayoutProps) {
         <div className="auth-card">
           <div className="auth-mobile-brand">
             <div className="brandmark">GL</div>
-            <span>green liga</span>
+            <span>green league</span>
           </div>
           <h1>{title}</h1>
           {lead && <p className="lead">{lead}</p>}

@@ -11,7 +11,7 @@ export function HomePage() {
         <div className="hero-inner">
           <h2>
             Olá, {firstName}.<br />
-            <span>Bem-vindo à Green Liga.</span>
+            <span>Bem-vindo à Green League.</span>
           </h2>
           <p>
             Sua conta está pronta. As rodadas, os palpites e a classificação chegam nas próximas etapas. Enquanto isso,

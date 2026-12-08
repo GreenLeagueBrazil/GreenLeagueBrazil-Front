@@ -21,7 +21,7 @@ export function AppShell() {
         <div className="brand">
           <div className="brandmark">GL</div>
           <div>
-            <div className="brandname">green liga</div>
+            <div className="brandname">green league</div>
             <div className="brandtag">futebol + estratégia</div>
           </div>
         </div>
@@ -56,10 +56,10 @@ export function AppShell() {
         <header className="topbar">
           <div className="mobilebrand">
             <div className="brandmark">GL</div>
-            <span>green liga</span>
+            <span>green league</span>
           </div>
           <div className="crumb">
-            Green Liga <span style={{ padding: '0 8px', color: '#bbc5b9' }}>/</span>
+            Green League <span style={{ padding: '0 8px', color: '#bbc5b9' }}>/</span>
             <strong>{TITLES[pathname] ?? ''}</strong>
           </div>
           <button type="button" className="button ghost small mobile-logout" onClick={() => void signOut()}>

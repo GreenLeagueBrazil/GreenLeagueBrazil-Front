@@ -1,4 +1,4 @@
-# Green Liga: front-end
+# Green League: front-end
 
 Web app (React 19 + TypeScript + Vite), pensado **mobile-first** (o CSS base é o do celular; telas maiores entram por
 `min-width`). A API fica no repositório irmão `GreenleagueBrazil-Back`.
